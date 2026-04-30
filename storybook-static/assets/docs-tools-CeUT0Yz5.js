@@ -1,0 +1,1 @@
+import{n as e}from"./chunk-BneVvdWh.js";import{g as t}from"./chunk-KJHJLCBK-DR-6JiYp.js";var n=e((()=>{t()}));export{n as t};

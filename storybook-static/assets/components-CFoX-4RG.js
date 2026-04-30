@@ -1,0 +1,1 @@
+import{r as e}from"./chunk-RD3KTAHR-ByHoqH0F.js";import{rt as t}from"./components-CEhdFQ7_.js";t();export{e as createCopyToClipboardFunction};

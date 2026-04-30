@@ -1,0 +1,1 @@
+import{c as e,g as t}from"./theming-CoseumfD.js";e();export{t as color};
