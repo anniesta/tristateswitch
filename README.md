@@ -163,3 +163,7 @@ npm run lint
 ## License
 
 MIT
+
+## Live Demo
+
+https://tristateswitch.vercel.app
